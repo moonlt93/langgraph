@@ -1,3 +1,4 @@
 /income_tax_collection
 .python-version
 .env
+__pycache__
